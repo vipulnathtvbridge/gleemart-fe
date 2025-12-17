@@ -1,0 +1,22 @@
+blockTemplates:
+- icon:
+    style: fas
+    id: fa-arrows-v
+  childBlocks:
+    combination: IncludeSelected
+  type: Block
+  fieldGroups:
+  - id: General
+    fields:
+    - id: _name
+    - id: EmptyBlockSize
+    - id: BackgroundColor
+    administration:
+      collapsed: false
+    storefront:
+      visible: false
+  id: GLEmpty
+  category: Pages
+  name:
+    en-US: Empty Block (GL)
+    sv-SE: Empty Block (GL)
