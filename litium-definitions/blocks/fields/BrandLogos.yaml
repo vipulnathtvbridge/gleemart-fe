@@ -5,13 +5,15 @@ blockFields:
     en-US: Brand Logos
     sv-SE: Varumärkeslogotyper
   settings:
+    multiCulture: false
     administration:
+      columns: false
+      filter: false
       readonly: false
     storefront:
       visible: true
       searchable: false
   option:
-    $type: Litium.FieldFramework.FieldTypes.MultiFieldOption, Litium.Abstractions
     fields:
     - BlockImagePointer
     isArray: true

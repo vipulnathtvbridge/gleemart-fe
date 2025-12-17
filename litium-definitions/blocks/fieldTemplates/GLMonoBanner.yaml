@@ -1,5 +1,6 @@
 blockTemplates:
-- icon:
+- category: Pages
+  icon:
     style: fas
     id: fa-box
   childBlocks:
@@ -44,7 +45,6 @@ blockTemplates:
     storefront:
       visible: true
   id: GLMonoBanner
-  category: Pages
   name:
     en-US: Mono Banner Block (GL)
     sv-SE: Mono Banner Block (GL)

@@ -1,5 +1,6 @@
 blockTemplates:
-- icon:
+- category: Pages
+  icon:
     style: fas
     id: fa-arrows-v
   childBlocks:
@@ -16,7 +17,6 @@ blockTemplates:
     storefront:
       visible: false
   id: GLEmpty
-  category: Pages
   name:
     en-US: Empty Block (GL)
     sv-SE: Empty Block (GL)

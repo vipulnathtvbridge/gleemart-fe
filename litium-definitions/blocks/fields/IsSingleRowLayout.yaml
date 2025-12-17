@@ -1,15 +1,15 @@
 blockFields:
-  - id: IsSingleRowLayout
-    name:
-      en-US: Single Row Layout
-      sv-SE: Enkel radlayout
-    type: Boolean
-    settings:
-      multiCulture: false
-      administration:
-        columns: false
-        filter: false
-        readonly: false
-      storefront:
-        visible: true
-        searchable: false
+- id: IsSingleRowLayout
+  type: Boolean
+  name:
+    en-US: Single Row Layout
+    sv-SE: Enkel radlayout
+  settings:
+    multiCulture: false
+    administration:
+      columns: false
+      filter: false
+      readonly: false
+    storefront:
+      visible: true
+      searchable: false

@@ -1,5 +1,6 @@
 blockTemplates:
-- icon:
+- category: Pages
+  icon:
     style: fas
     id: fa-t
   childBlocks:
@@ -26,7 +27,6 @@ blockTemplates:
     storefront:
       visible: true
   id: GLText
-  category: Pages
   name:
     en-US: Text Block (GL)
     sv-SE: Text Block (GL)

@@ -1,31 +1,29 @@
 blockFields:
-  - id: ButtonColor
-    name:
-      en-US: Button Color
-      sv-SE: Knappfärg
-    type: TextOption
-    settings:
-      multiCulture: false
-      administration:
-        columns: false
-        filter: false
-        readonly: false
-      storefront:
-        visible: true
-        searchable: true
-    option:
-      items:
-        - value: primary
-          name:
-            en-US: Primary
-            sv-SE: Primär
-        - value: secondary
-          name:
-            en-US: Secondary
-            sv-SE: Sekundär
-        - value: accent
-          name:
-            en-US: Accent
-            sv-SE: Accent
-      multiSelect: false
-      manualSort: false
+- id: ButtonColor
+  type: TextOption
+  name:
+    en-US: Button Color
+    sv-SE: Knappfärg
+  settings:
+    multiCulture: false
+    administration:
+      columns: false
+      filter: false
+      readonly: false
+    storefront:
+      visible: true
+      searchable: true
+  option:
+    items:
+    - name:
+        en-US: Primary
+        sv-SE: Primär
+      value: primary
+    - name:
+        en-US: Secondary
+        sv-SE: Sekundär
+      value: secondary
+    - name:
+        en-US: Accent
+        sv-SE: Accent
+      value: accent

@@ -84,6 +84,18 @@ export async function middleware(request: NextRequest) {
     response.cookies.set(CookieKeys.ChannelId, data.channel.id);
   }
 
+  const channelId = data?.channel?.id;
+
+  if (
+    channelId &&
+    (
+      !request.cookies.has(CookieKeys.ChannelId) ||
+      request.cookies.get(CookieKeys.ChannelId)?.value !== channelId
+    )
+  ) {
+    response.cookies.set(CookieKeys.ChannelId, channelId);
+  }
+
   return response;
 }
 

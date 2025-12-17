@@ -1,21 +1,23 @@
 blockFields:
-  - id: CarouselSlides
-    type: MultiField
-    name:
-      en-US: Carousel Slides
-      sv-SE: Karusellbilder
-    settings:
-      administration:
-        readonly: false
-      storefront:
-        visible: true
-        searchable: true
-    option:
-      $type: Litium.FieldFramework.FieldTypes.MultiFieldOption, Litium.Abstractions
-      fields:
-        - Title
-        - SlideDescription
-        - ButtonLabel
-        - NavigationLink
-        - SlideImage
-      isArray: true
+- id: CarouselSlides
+  type: MultiField
+  name:
+    en-US: Carousel Slides
+    sv-SE: Karusellbilder
+  settings:
+    multiCulture: false
+    administration:
+      columns: false
+      filter: false
+      readonly: false
+    storefront:
+      visible: true
+      searchable: true
+  option:
+    fields:
+    - Title
+    - SlideDescription
+    - ButtonLabel
+    - NavigationLink
+    - SlideImage
+    isArray: true

@@ -27,4 +27,3 @@ blockFields:
         en-US: Quotes Department
         sv-SE: Offertavdelning
       value: quotes@example.com
-    multiSelect: false

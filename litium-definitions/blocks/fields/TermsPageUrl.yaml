@@ -8,11 +8,13 @@ blockFields:
     en-US: Link to terms and conditions page
     sv-SE: Länk till villkorssidan
   settings:
+    multiCulture: false
     administration:
+      columns: false
+      filter: false
       readonly: false
     storefront:
       visible: true
       searchable: false
   option:
     entityType: WebsitesPage
-    multiSelect: false

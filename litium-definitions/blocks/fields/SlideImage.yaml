@@ -1,15 +1,15 @@
 blockFields:
-  - id: SlideImage
-    name:
-      en-US: Slide Image
-      sv-SE: Bildbild
-    type: MediaPointerImage
-    settings:
-      multiCulture: false
-      administration:
-        columns: false
-        filter: false
-        readonly: false
-      storefront:
-        visible: true
-        searchable: false
+- id: SlideImage
+  type: MediaPointerImage
+  name:
+    en-US: Slide Image
+    sv-SE: Bildbild
+  settings:
+    multiCulture: false
+    administration:
+      columns: false
+      filter: false
+      readonly: false
+    storefront:
+      visible: true
+      searchable: false

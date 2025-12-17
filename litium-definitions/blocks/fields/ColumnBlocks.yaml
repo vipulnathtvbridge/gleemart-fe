@@ -5,13 +5,15 @@ blockFields:
     en-US: ColumnBlocks
     sv-SE: ColumnBlocks
   settings:
+    multiCulture: false
     administration:
+      columns: false
+      filter: false
       readonly: false
     storefront:
       visible: true
       searchable: true
   option:
-    $type: Litium.FieldFramework.FieldTypes.MultiFieldOption, Litium.Abstractions
     fields:
     - BlockTitle
     - MultiLangEditor

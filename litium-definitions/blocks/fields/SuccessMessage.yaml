@@ -8,7 +8,10 @@ blockFields:
     en-US: Message to display after successful registration
     sv-SE: Meddelande som visas efter lyckad registrering
   settings:
+    multiCulture: false
     administration:
+      columns: false
+      filter: false
       readonly: false
     storefront:
       visible: true

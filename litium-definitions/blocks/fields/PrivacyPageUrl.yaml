@@ -8,11 +8,13 @@ blockFields:
     en-US: Link to privacy policy page
     sv-SE: Länk till integritetspolicysidan
   settings:
+    multiCulture: false
     administration:
+      columns: false
+      filter: false
       readonly: false
     storefront:
       visible: true
       searchable: false
   option:
     entityType: WebsitesPage
-    multiSelect: false

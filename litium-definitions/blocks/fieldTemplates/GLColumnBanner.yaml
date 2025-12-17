@@ -1,5 +1,6 @@
 blockTemplates:
-- icon:
+- category: Pages
+  icon:
     style: fas
     id: fa-image
   childBlocks:
@@ -26,7 +27,6 @@ blockTemplates:
     storefront:
       visible: true
   id: GLColumnBanner
-  category: Pages
   name:
     en-US: Column Banner Block (GL)
     sv-SE: Column Banner Block (GL)

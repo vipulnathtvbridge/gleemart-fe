@@ -8,7 +8,10 @@ blockFields:
     en-US: Fields to be displayed in the customer registration form
     sv-SE: Fält som ska visas upp i kundregistreringsformuläret
   settings:
+    multiCulture: false
     administration:
+      columns: false
+      filter: false
       readonly: false
     storefront:
       visible: true
