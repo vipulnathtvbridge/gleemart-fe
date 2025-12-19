@@ -4,8 +4,8 @@ import React from 'react';
 
 import { Block } from 'models/block';
 import { TextOption } from 'models/option';
-import { Product } from 'models/Product';
-import { ProductCard } from '../products/ProductCard';
+import { ProductItem } from 'models/products';
+import ProductCard from '../products/ProductCard';
 
 export interface GLProductListingBlockProps extends Block {
   fields: {
@@ -15,18 +15,20 @@ export interface GLProductListingBlockProps extends Block {
     backgroundColor?: TextOption;
     fullWidthBlock: boolean;
   };
-  products?: Product[];
-  onProductClick?: (product: Product) => void;
+  products?: ProductItem[];
+  onProductClick?: (product: ProductItem) => void;
 }
 
 export const GLProductListingBlock: React.FC<GLProductListingBlockProps> = ({
   fields,
   products = [],
-  onProductClick
+  onProductClick,
 }) => {
   // Build container styles
   const containerStyle: React.CSSProperties = {
-    ...(fields.backgroundColor?.value && { backgroundColor: fields.backgroundColor.value })
+    ...(fields.backgroundColor?.value && {
+      backgroundColor: fields.backgroundColor.value,
+    }),
   };
 
   // Build container classes
@@ -50,8 +52,8 @@ export const GLProductListingBlock: React.FC<GLProductListingBlockProps> = ({
             {products.map((product) => (
               <ProductCard
                 key={product.id}
-                product={product}
-                onProductClick={onProductClick}
+                {...product}
+                // onProductClick={onProductClick}
               />
             ))}
           </div>
