@@ -3,12 +3,12 @@
 
 import { Block } from 'models/block';
 import { TextOption } from 'models/option';
-import { Product } from 'models/Product';
+import { ProductItem } from 'models/products';
 import DOMPurify from 'isomorphic-dompurify';
 import React, { useMemo } from 'react';
 import Image from 'next/image';
 
-import { ProductCard } from '../products/ProductCard';
+import ProductCard from '../products/ProductCard';
 
 export interface GLFeaturedProductsBannerBlockProps extends Block {
   fields: {
@@ -33,8 +33,8 @@ export interface GLFeaturedProductsBannerBlockProps extends Block {
     productsLinkList?: string[];
     showVariants?: boolean;
   };
-  products?: Product[];
-  onProductClick?: (product: Product) => void;
+  products?: ProductItem[];
+  onProductClick?: (product: ProductItem) => void;
 }
 
 export const GLFeaturedProductsBannerBlock: React.FC<GLFeaturedProductsBannerBlockProps> = ({
@@ -174,8 +174,8 @@ export const GLFeaturedProductsBannerBlock: React.FC<GLFeaturedProductsBannerBlo
             {products.map((product) => (
               <ProductCard
                 key={product.id}
-                product={product}
-                onProductClick={onProductClick}
+                {...product}
+                // onProductClick={onProductClick}
               />
             ))}
           </div>
