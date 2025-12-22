@@ -22,6 +22,10 @@ module.exports = {
         error: colors.red[600],
         'disabled-background': '#f8f8f8',
         'disabled-border': '#dcdcdc',
+        'brand-black': '#1A2332',
+        'brand-yellow': '#E8FF00',
+        'stock-green': '#4F8D56',
+        'brand-beige': '#F8F6F2',
       },
       textColor: {
         primary: colors.black,
